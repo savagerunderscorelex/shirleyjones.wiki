@@ -1,5 +1,6 @@
 ## Character Boards
-I recently finished writing the lore for Cimani, the person whose death you're investigating in the game. I've also written the backgrounds for 6 of the 10 suspects I plan to include. 
+
+I recently finished writing the lore for Cimani, the person whose death you're investigating in the game. I've also written the backgrounds for 6 of the 10 suspects I plan to include.
 
 You can look at them here: [Shirley Jones Character Boards](https://app.milanote.com/1Vibln1RYkiP5h?p=7CYVKcalP73)
 
